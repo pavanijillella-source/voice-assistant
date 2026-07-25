@@ -1,0 +1,10 @@
+
+and paste this:
+
+```txt
+pyttsx3
+SpeechRecognition
+wikipedia
+requests
+sounddevice
+scipy

@@ -2,31 +2,41 @@
 
 ## 📌 Project Overview
 
-Amigo AI Voice Assistant is a Python-based voice assistant that enables users to interact with their system using voice commands. It uses speech recognition to convert user voice input into text and provides responses through text-to-speech technology.
+Amigo AI Voice Assistant is a Python-based voice assistant that enables users to interact with their system using voice commands. The assistant converts user speech into text, processes the commands, and provides responses using text-to-speech technology.
 
-The project demonstrates the implementation of a simple AI chatbot using Python functions, voice processing, API integration, and automation techniques.
+This project demonstrates the implementation of a simple AI chatbot using Python functions, speech recognition, text-to-speech conversion, API integration, and automation techniques.
 
-This project was developed as part of the **Intermediate AI Chatbot Task** to understand the basics of Natural Language Processing and voice-based interaction.
+The project was developed as part of the **Intermediate AI Chatbot Task** to understand the basics of Natural Language Processing and voice-based interaction.
 
 ---
 
-## ✨ Features
+# ✨ Features
 
-### 🎤 Voice Interaction
-- Converts voice commands into text using Speech Recognition.
+## 🎤 Voice Interaction
+
+- Converts user voice input into text using Speech Recognition.
 - Provides voice responses using Text-to-Speech.
-- Enables real-time interaction between user and assistant.
+- Enables real-time communication between the user and assistant.
 
-### 🧠 AI Chatbot Functionality
+---
+
+## 🧠 AI Chatbot Interaction
+
 - Handles basic user conversations.
-- Processes user commands.
-- Provides appropriate responses based on user queries.
+- Processes voice commands.
+- Provides responses based on user queries.
 
-### 📚 Wikipedia Search
-- Searches Wikipedia for requested information.
-- Provides summarized results through voice output.
+---
 
-### 🌐 Web Automation
+## 📚 Wikipedia Search
+
+- Searches Wikipedia for requested topics.
+- Provides summarized information through voice output.
+
+---
+
+## 🌐 Web Automation
+
 The assistant can open:
 
 - YouTube
@@ -34,26 +44,43 @@ The assistant can open:
 - GitHub
 - Stack Overflow
 
-### 🌦 Weather Information
-- Fetches live weather information using an API.
-- Provides weather details for requested locations.
+---
 
-### 😂 Entertainment Features
-- Generates random jokes using an online API.
+## 🌦 Weather Information
+
+- Fetches live weather information using an online API.
+- Provides current weather details for requested cities.
+
+---
+
+## 😂 Entertainment Features
+
+- Generates random jokes using an API.
 - Provides interactive responses.
 
-### 💻 System Automation
+---
+
+## 💻 System Automation
+
 The assistant can:
 
 - Open WhatsApp
 - Open Local Disk C
 - Open Local Disk D
 
-### 🕒 Date and Time
-- Provides the current time.
-- Provides today's date.
+---
 
-### 🔴 Exit Commands
+## 🕒 Date and Time
+
+The assistant provides:
+
+- Current time
+- Today's date
+
+---
+
+## 🔴 Exit Commands
+
 The assistant can be stopped using commands:
 
 - Sleep
@@ -79,7 +106,6 @@ The assistant can be stopped using commands:
 pyttsx3
 SpeechRecognition
 wikipedia
-webbrowser
 requests
 sounddevice
 scipy
@@ -92,7 +118,13 @@ scipy
 ## Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/pavanijillella-source/voice-assistant.git
+```
+
+## Navigate to the project directory
+
+```bash
+cd voice-assistant
 ```
 
 ## Install required dependencies
@@ -104,7 +136,7 @@ pip install -r requirements.txt
 ## Run the application
 
 ```bash
-python main.py
+python python.py
 ```
 
 ---
@@ -112,15 +144,12 @@ python main.py
 # 📂 Project Structure
 
 ```
-Amigo-AI-Voice-Assistant
+voice-assistant
 
 │
-├── main.py
+├── python.py
 ├── requirements.txt
-├── README.md
-│
-└── screenshots
-    └── output.png
+└── README.md
 ```
 
 ---
@@ -189,7 +218,6 @@ Through this project, I learned:
 Possible improvements:
 
 - Advanced NLP-based responses
-- Wake word detection
 - Graphical User Interface
 - More automation features
 - Integration with AI language models
